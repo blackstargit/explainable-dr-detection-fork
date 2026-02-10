@@ -1,6 +1,6 @@
 run:
 	echo "Running application"
-	python3 src/main.py
+	python src/main.py
 
 
 train:
